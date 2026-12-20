@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Replication package: hosting AI servers in cold-climate homes with surplus rooftop solar"
+authors:
+  - family-names: Zhang
+    given-names: Liang
+    affiliation: "University of Arizona; National Laboratory of the Rockies (NLR)"
+repository-code: "https://github.com/TensorBuildLab/residential-data-center-feasibility"
+license: BSD-3-Clause
+preferred-citation:
+  type: unpublished
+  title: "Hosting AI servers in cold-climate homes with surplus rooftop solar: a city-scale energy feasibility study and comparison with a data center"
+  authors:
+    - family-names: Zhang
+      given-names: Liang
+  year: 2026
+  notes: "Manuscript submitted for publication."

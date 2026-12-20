@@ -1,0 +1,12 @@
+# third-party tools, simulation output and scratch files are never committed
+/tools/
+/runs/
+/tmp/
+/data/processed/
+/data/raw/
+/env.local.sh
+# samples are shipped compressed; the unpacked and derived csv files are local
+/data/samples/*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

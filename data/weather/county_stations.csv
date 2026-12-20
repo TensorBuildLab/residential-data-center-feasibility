@@ -1,0 +1,14 @@
+county,name,method,station_zip
+G0400130,"AZ, Maricopa County",exact,AZ_Arizona/USA_AZ_Phoenix-Sky.Harbor.Intl.AP.722780_TMY3.zip
+G0600370,"CA, Los Angeles County",exact,CA_California/USA_CA_Hawthorne.Muni.AP-Northrop.Field.722956_TMY3.zip
+G0800310,"CO, Denver County",exact,CO_Colorado/USA_CO_Aurora-Buckley.AFB.724695_TMY3.zip
+G1200860,"FL, Miami-Dade County",exact,FL_Florida/USA_FL_Miami.Intl.AP.722020_TMY3.zip
+G1300890,"GA, DeKalb County",exact,GA_Georgia/USA_GA_DeKalb-Peachtree.AP.722196_TMY3.zip
+G1301210,"GA, Fulton County",exact,GA_Georgia/USA_GA_DeKalb-Peachtree.AP.722196_TMY3.zip
+G1700310,"IL, Cook County",exact,IL_Illinois/USA_IL_Chicago.Midway.Intl.AP.725340_TMY3.zip
+G2405100,"MD, Baltimore city",exact,MD_Maryland/USA_MD_Baltimore-Washington.Intl.Marshall.AP.724060_TMY3.zip
+G2700530,"MN, Hennepin County",synthesized,MN_Minnesota/USA_MN_Minneapolis-Crystal.AP.726575_TMY3.zip
+G4801570,"TX, Fort Bend County",exact,TX_Texas/USA_TX_Houston-Hobby.AP.722440_TMY3.zip
+G4802010,"TX, Harris County",exact,TX_Texas/USA_TX_Houston-Bush.Intercontinental.AP.722430_TMY3.zip
+G4803390,"TX, Montgomery County",exact,TX_Texas/USA_TX_Houston-Hooks.AP.722429_TMY3.zip
+G5300330,"WA, King County",exact,WA_Washington/USA_WA_Renton.Muni.AP.727934_TMY3.zip

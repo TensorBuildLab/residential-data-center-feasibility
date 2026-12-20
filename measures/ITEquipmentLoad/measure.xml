@@ -1,0 +1,112 @@
+<?xml version="1.0"?>
+<measure>
+  <schema_version>3.1</schema_version>
+  <name>it_equipment_load</name>
+  <uid>6f1c2a8e-3d4b-4c55-9a7e-2b1f0c9d8e71</uid>
+  <version_id>0d6f5e2a-7c1b-4f8e-9a3d-5b2c1e0f9a11</version_id>
+  <version_modified>2026-11-11T00:00:00Z</version_modified>
+  <xml_checksum>00000000</xml_checksum>
+  <class_name>ITEquipmentLoad</class_name>
+  <display_name>IT Equipment Load</display_name>
+  <description>Adds a scheduled IT/GPU electric load with heat gain to conditioned space, garage, or outdoors.</description>
+  <modeler_description>Creates an ElectricEquipment object (end-use subcategory starting with "misc plug loads") in the chosen OS-HPXML space.</modeler_description>
+  <arguments>
+    <argument>
+      <name>it_design_power_w</name>
+      <display_name>IT wall power at full load (W)</display_name>
+      <type>Double</type>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>2800</default_value>
+    </argument>
+    <argument>
+      <name>location</name>
+      <display_name>Location of the IT equipment</display_name>
+      <type>Choice</type>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>conditioned space</default_value>
+      <choices>
+        <choice><value>conditioned space</value><display_name>conditioned space</display_name></choice>
+        <choice><value>garage</value><display_name>garage</display_name></choice>
+        <choice><value>outside</value><display_name>outside</display_name></choice>
+      </choices>
+    </argument>
+    <argument>
+      <name>garage_fallback</name>
+      <display_name>If location=garage and the unit has no garage</display_name>
+      <type>Choice</type>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>outside</default_value>
+      <choices>
+        <choice><value>outside</value><display_name>outside</display_name></choice>
+        <choice><value>conditioned space</value><display_name>conditioned space</display_name></choice>
+        <choice><value>skip</value><display_name>skip</display_name></choice>
+      </choices>
+    </argument>
+    <argument>
+      <name>constant_fraction</name>
+      <display_name>Constant load fraction (used when schedule_csv_path is empty)</display_name>
+      <type>Double</type>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>1</default_value>
+    </argument>
+    <argument>
+      <name>schedule_csv_path</name>
+      <display_name>Absolute path to CSV of hourly fractions (8760 rows, one column, no header)</display_name>
+      <type>String</type>
+      <required>false</required>
+      <model_dependent>false</model_dependent>
+    </argument>
+    <argument>
+      <name>rejected_schedule_csv_path</name>
+      <display_name>Optional CSV of hourly fractions of rated power whose heat is rejected outdoors (8760 rows)</display_name>
+      <type>String</type>
+      <required>false</required>
+      <model_dependent>false</model_dependent>
+    </argument>
+    <argument>
+      <name>fraction_radiant</name>
+      <display_name>Radiant fraction of heat gain</display_name>
+      <type>Double</type>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>0.1</default_value>
+    </argument>
+    <argument>
+      <name>end_use_subcategory</name>
+      <display_name>End-use subcategory (must start with "misc plug loads")</display_name>
+      <type>String</type>
+      <required>true</required>
+      <model_dependent>false</model_dependent>
+      <default_value>misc plug loads it equipment</default_value>
+    </argument>
+  </arguments>
+  <outputs />
+  <provenances />
+  <tags>
+    <tag>Equipment.Electric Equipment</tag>
+  </tags>
+  <attributes>
+    <attribute>
+      <name>Measure Type</name>
+      <value>ModelMeasure</value>
+      <datatype>string</datatype>
+    </attribute>
+  </attributes>
+  <files>
+    <file>
+      <version>
+        <software_program>OpenStudio</software_program>
+        <identifier>3.9.0</identifier>
+        <min_compatible>3.9.0</min_compatible>
+      </version>
+      <filename>measure.rb</filename>
+      <filetype>rb</filetype>
+      <usage_type>script</usage_type>
+      <checksum>00000000</checksum>
+    </file>
+  </files>
+</measure>
