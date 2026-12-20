@@ -192,4 +192,4 @@ The last five scripts need only the files in `results/` (`scripts/tables_and_fig
 | `city_base.py`, `city_model.py` | City load, PV adoption, host selection, hosted-minus-unhosted differences |
 | `common.py`, `load_shape.py` | Calendar, emission factors, load-shape metrics |
 | `analyze.py`, `robust.py`, `key_numbers.py`, `tables.py`, `tables_robust.py`, `breakeven.py`, `figures.py` | Results |
-| `smoke_check.py` | Comparison of the smoke test with the paper |
+| `smoke_check.py`, `weather_sensitivity.py` | Comparison of the smoke test with the paper; sensitivity to the weather files |

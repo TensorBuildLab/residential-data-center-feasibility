@@ -100,7 +100,23 @@ For the ten main counties, compared hour by hour:
 | Dew point and relative humidity | identical in five counties; differ in 2 to 364 hours in four; dew point differs in most hours in Hennepin County (mean 0.4 °C against 0.1 °C) |
 | Horizontal infrared radiation from the sky | differs in nearly every hour; annual mean higher in the official files by 0.4 W/m² (Seattle) to 10 W/m² (Denver) among the five main cities, and by 18 W/m² in Phoenix |
 
-**Effect on the results.** WEATHER_SENSITIVITY_PLACEHOLDER
+**Effect on the results.** The host homes of the five main cities were simulated again with the official archive, with and without a
+server and without load shifting (3,286 simulations; `scripts/extra_official_weather.sh`,
+`results/weather_sensitivity.csv`). Values for the average host, weather files of the paper → official archive:
+
+| City | Heating fuel displaced (kWh per kWh of IT) | Electricity beyond IT (kWh per kWh) | Load added at the winter peak hour (MW per MW) | Load added at the summer peak hour (MW per MW) | Added hours above the cooling setpoint |
+|---|---:|---:|---:|---:|---:|
+| Baltimore | 0.590 → 0.586 | 0.063 → 0.066 | 0.614 → 0.614 | 0.772 → 0.779 | 85 → 73 |
+| Seattle | 0.729 → 0.727 | −0.016 → −0.017 | 0.644 → 0.640 | 0.709 → 0.706 | 48 → 53 |
+| Chicago | 0.719 → 0.716 | 0.065 → 0.069 | 0.620 → 0.620 | 0.719 → 0.741 | 103 → 70 |
+| Denver | 0.646 → 0.642 | −0.003 → 0.000 | 0.550 → 0.548 | 0.736 → 0.735 | 82 → 88 |
+| Minneapolis | 0.815 → 0.814 | 0.035 → 0.039 | 0.672 → 0.668 | 0.675 → 0.710 | 106 → 45 |
+
+The energy results change by at most 0.005 kWh per kWh of IT energy and the winter peak by at most 0.004 MW per MW.
+The summer results are more sensitive: the added hours above the cooling setpoint fall in Baltimore, Chicago and
+Minneapolis, and where they fall the air conditioners remove more of the server's heat at the peak hour, so the
+load added at the summer peak rises by up to 0.035 MW per MW. The peak hours in this comparison are those of the
+city load of the paper; the city load itself was not simulated again.
 
 To run with the official archive, set `WEATHER_ZIP=$RDC_ROOT/tools/weather/Buildstock_TMY3_FIPS.zip` in
 `env.local.sh`.
