@@ -17,7 +17,7 @@ under the same weather.
 |---|---|---|---|
 | Rebuild every table and figure of the paper from the result files | Python only | 2 minutes | [Quick start](#quick-start-tables-and-figures) |
 | Check that the simulation tools work on your machine | Linux, 10 GB disk | 30 minutes, mostly downloads | [Smoke test](#smoke-test-of-the-simulation-tools) |
-| Repeat all simulations and the analysis | Linux workstation or server, 300 GB disk, 128 GB memory | 1 to 3 days | [docs/PIPELINE.md](docs/PIPELINE.md) |
+| Repeat all simulations and the analysis | Linux workstation or server, 300 GB disk, 64 GB memory | 1 to 3 days | [docs/PIPELINE.md](docs/PIPELINE.md) |
 
 ## Contents
 
@@ -60,8 +60,8 @@ This rewrites
 | `results/key_numbers.md` | Longer tables per city and case |
 | `figures/fig1_method.png` to `fig8_energy_carbon.png` | Figures 1 to 8 |
 
-`git status` should then show no change in `results/` apart from the image files, which can differ in a few
-bytes between matplotlib versions.
+The Markdown tables and the figures come out unchanged (`git status`). The `.csv` files that the scripts rewrite
+can differ from the shipped ones in the last decimal digits (about 1e-12) with other versions of numpy and pandas.
 
 ## Smoke test of the simulation tools
 
