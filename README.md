@@ -3,7 +3,7 @@
 Code, inputs and result files for the paper
 
 > L. Zhang, "Hosting AI servers in cold-climate homes with surplus rooftop solar: a city-scale energy
-> feasibility study and comparison with a data center" (manuscript submitted for publication, 2026).
+> feasibility study and comparison with a data center" (manuscript in preparation, 2026).
 
 The study places the same AI servers, doing the same hourly work, either in one data center or one per home in
 the homes whose rooftop PV exports the largest surplus, and compares the electricity load, energy use, use of
